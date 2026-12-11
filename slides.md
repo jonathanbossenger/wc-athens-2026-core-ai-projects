@@ -146,12 +146,19 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - 04 AI Experiments: https://wordpress.org/plugins/ai/
 33. Build your first AI-Powered WordPress plugin
     - https://developer.wordpress.org/news/2026/07/build-your-first-ai-powered-wordpress-plugin/
-    - A detailed tutorial of how to implement all 4 building blocks in an afternoon
+    - A detailed tutorial of how to implement Abilities, the AI Client and the MCP Adapter in a custom plugin
 34. Want more?
     - wp-bench: benchmark models for WordPress development (https://github.com/WordPress/wp-bench)
     - agent-skills: expert WordPress knowledge for AI coding assistants (https://github.com/WordPress/agent-skills)
     - (image: slide-21-want-more.jpg)
-35. A recent wp-bench run
+35. wp-bench
+    - The official WordPress AI benchmark
+    - Measures how well language models write WordPress code
+    - 350 tasks: Core APIs, hooks, database operations and security
+    - WordPress is the grader: code runs in a real, sandboxed WordPress site
+    - `wp-bench run --config wp-bench.config.yaml`
+    - https://github.com/WordPress/wp-bench
+36. A recent wp-bench run
     - Latest three models from OpenAI, Anthropic and Google · 350 tests each
     - 1 Claude Opus 5.5 (Anthropic) 90.6%
     - 2 Gemini 4 Argon (Google) 90.0%
@@ -163,13 +170,13 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - 8 Claude Haiku 5.5 (Anthropic) 82.3%
     - 9 GPT-6 Luna (OpenAI) 77.7%
     - https://wp-ai-benchmarks.space.fast/
-36. agent-skills
+37. agent-skills
     - Expert-level WordPress knowledge for AI coding assistants
     - `npx skills add WordPress/agent-skills --list`
     - `npx skills add WordPress/agent-skills --skill wp-abilities-api`
     - Skills: wp-abilities-api, wp-block-development, wp-block-themes, wp-plugin-development, wp-rest-api, wp-interactivity-api, wp-performance, wp-phpstan, wp-playground, wp-wpcli-and-ops, + more
     - https://github.com/WordPress/agent-skills
-37. Thank you.
+38. Thank you.
     - jonathanbossenger@gmail.com
     - https://jonathanbossenger.com/
     - (image: WordCamp_Athens_2026-1024.jpeg, QR code, bottom right)
