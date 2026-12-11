@@ -456,6 +456,7 @@ add_action( 'wp_abilities_api_init', 'my_plugin_register_abilities' );</pre>
       <ul class="sq" style="max-width:1500px">
         <li><strong>WordPress 6.9:</strong> <code style="white-space:nowrap; font-size:0.85em">core/get-site-info</code>, <code style="white-space:nowrap; font-size:0.85em">core/get-user-info</code>, <code style="white-space:nowrap; font-size:0.85em">core/get-environment-info</code></li>
         <li><strong>New in WordPress 7.2:</strong> <code style="white-space:nowrap; font-size:0.85em">core/content-query</code>, <code style="white-space:nowrap; font-size:0.85em">core/settings-get</code>, <code style="white-space:nowrap; font-size:0.85em">core/users-query</code></li>
+        <li>Abilities calling Abilities</li>
         <li>More to come in <strong>7.3</strong></li>
       </ul>
     </div>
@@ -505,7 +506,8 @@ add_action( 'wp_abilities_api_init', 'my_plugin_register_abilities' );</pre>
     <div class="body">
       <h2>The WordPress <em>MCP Adapter</em></h2>
       <ul class="sq" style="max-width:1300px">
-        <li>Automatically adapts Abilities into <strong>MCP tools</strong>.</li>
+        <li>Can automatically adapt Abilities into <strong>MCP Tools and Resources</strong>.</li>
+        <li>Controlled at the Ability level via a simple switch.</li>
         <li>Works with any AI agent application: chat, IDE and more.</li>
         <li>HTTP (web) and STDIO (local) transports.</li>
         <li>Not in Core (yet): install it as a Composer package or the <strong>MCP Adapter plugin</strong>.</li>

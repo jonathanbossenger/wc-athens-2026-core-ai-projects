@@ -55,6 +55,7 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - A baseline set of Abilities for common site management workflows
     - WordPress 6.9: core/get-site-info, core/get-user-info, core/get-environment-info
     - New in WordPress 7.2: core/content-query, core/settings-get, core/users-query
+    - Abilities calling Abilities
     - More to come in 7.3
 13. Learn the Abilities API
     - https://github.com/WordPress/abilities-api
@@ -68,7 +69,8 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - Giving AI agents context since 2025
     - (image: slide-10-abilities-tools-resources.jpg)
 16. The WordPress MCP Adapter
-    - Automatically adapts Abilities into MCP tools
+    - Can automatically adapt Abilities into MCP Tools and Resources
+    - Controlled at the Ability level via a simple switch
     - Works with any AI agent application: chat, IDE and more
     - HTTP (web) and STDIO (local) transports
     - Not in Core (yet): install it as a Composer package or the MCP Adapter plugin
