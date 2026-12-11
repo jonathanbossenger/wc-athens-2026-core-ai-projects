@@ -46,43 +46,47 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
    - 20 years of open source, now with structured inputs and outputs
    - Accessible via PHP, JavaScript and the REST API
    - Part of WordPress Core since WordPress 6.9
-10. Next: native Abilities
-    - A baseline set of Abilities for common site management workflows
-    - A few foundational Abilities may land in WordPress 7.2
-    - A useful native set is targeted for WordPress 7.3
-11. One registry, many consumers
+10. One registry, many consumers
     - (image: slide-08-abilities-api-diagram.png)
-12. Learn the Abilities API
+11. Registering an Ability
+    - Example code: wp_register_ability() for my-plugin/analyze-text, hooked to wp_abilities_api_init
+    - https://developer.wordpress.org/reference/functions/wp_register_ability/
+12. Current and future Abilities
+    - A baseline set of Abilities for common site management workflows
+    - WordPress 6.9: core/get-site-info, core/get-user-info, core/get-environment-info
+    - New in WordPress 7.2: core/content-query, core/settings-get, core/users-query
+    - More to come in 7.3
+13. Learn the Abilities API
     - https://github.com/WordPress/abilities-api
     - https://make.wordpress.org/core/2025/11/10/abilities-api-in-wordpress-6-9/
     - https://developer.wordpress.org/news/2025/11/introducing-the-wordpress-abilities-api/
 
 #### Section 2: MCP Adapter
 
-13. Section divider: 02 / 04 MCP Adapter, Abilities become tools and resources
-14. Abilities → tools & resources
+14. Section divider: 02 / 04 MCP Adapter, Abilities become tools and resources
+15. Abilities → tools & resources
     - Giving AI agents context since 2025
     - (image: slide-10-abilities-tools-resources.jpg)
-15. The WordPress MCP Adapter
+16. The WordPress MCP Adapter
     - Automatically adapts Abilities into MCP tools
     - Works with any AI agent application: chat, IDE and more
     - HTTP (web) and STDIO (local) transports
     - Not in Core (yet): install it as a Composer package or the MCP Adapter plugin
-16. On the road to Core
-    - 7.2: rapid iteration on reliability, security and usability
-    - 7.3: a proposal to bring MCP into Core (direct merge, or bundled so it can evolve independently)
 17. One adapter, any agent
     - (image: slide-12-mcp-adapter-diagram.png)
-18. Learn the MCP Adapter
+18. On the road to Core
+    - 7.2: rapid iteration on reliability, security and usability
+    - 7.3: a proposal to bring MCP into Core (direct merge, or bundled so it can evolve independently)
+19. Learn the MCP Adapter
     - https://modelcontextprotocol.io/
     - https://github.com/WordPress/mcp-adapter
     - https://wordpress.org/plugins/mcp-adapter/
     - https://developer.wordpress.org/news/2026/02/from-abilities-to-ai-agents-introducing-the-wordpress-mcp-adapter/
-19. WordPress for the agentic web
+20. WordPress for the agentic web
     - The goal: connecting an agent to your site should take one sign-in
     - Flow: an agent recognises your site → it sends you an authorization link → you sign in → done
     - https://make.wordpress.org/ai/2026/10/28/wordpress-for-the-agentic-web/
-20. Four workstreams
+21. Four workstreams
     - MCP Adapter: agents talk to WordPress over MCP
     - Abilities: what agents can do on your site
     - OAuth: authorize agents without sharing Application Passwords
@@ -92,31 +96,31 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
 
 #### Section 3: AI Client
 
-21. Section divider: 03 / 04 AI Client, making WordPress AI aware
-22. Making WordPress AI aware
+22. Section divider: 03 / 04 AI Client, making WordPress AI aware
+23. Making WordPress AI aware
     - One standard way for Core and plugins to talk to any AI provider
     - (image: slide-14-making-wordpress-ai-aware.jpg)
-23. The WordPress AI Client
+24. The WordPress AI Client
     - Registers AI providers for use inside WordPress
     - Fully extendable to work with any external AI provider
     - Anthropic, OpenAI and Google Gemini by default, plus community providers
     - Foundations shipped in WordPress 7.0, with the new Connectors page
-24. LLM agnostic
+25. LLM agnostic
     - (image: slide-16-ai-client-diagram.png)
-25. Learn the AI Client
+26. Learn the AI Client
     - https://make.wordpress.org/core/2026/03/24/introducing-the-ai-client-in-wordpress-7-0/
     - https://github.com/WordPress/php-ai-client
     - https://developer.wordpress.org/news/2026/05/how-to-build-an-image-generation-plugin-with-the-wordpress-ai-client/
 
 #### Section 4: AI Experiments
 
-26. Section divider: 04 / 04 AI Experiments, AI features you can try today
-27. The AI Experiments plugin
+27. Section divider: 04 / 04 AI Experiments, AI features you can try today
+28. The AI Experiments plugin
     - AI-powered features in your admin and editor. Nothing is on by default
     - Stats: 1 stable feature, 26 experiments
     - https://wordpress.org/plugins/ai/
     - (image: slide-18-ai-experiments.jpg)
-28. What's inside
+29. What's inside
     - Stable: image generation and editing. Everything else is an experiment you switch on
     - Editor writing tools
     - Editorial notes & updates
@@ -124,26 +128,26 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - Comments
     - Agentic web
     - Site owner controls
-29. Live demo: Let's try it together
-30. Try it yourself
+30. Live demo: Let's try it together
+31. Try it yourself
     - Install the plugin and connect your AI provider
     - https://wordpress.org/plugins/ai/
 
 #### Wrap-up and bonus
 
-31. Recap: the Core AI building blocks
+32. Recap: the Core AI building blocks
     - 01 Abilities API: https://github.com/WordPress/abilities-api
     - 02 MCP Adapter: https://github.com/WordPress/mcp-adapter
     - 03 AI Client: https://github.com/WordPress/php-ai-client
     - 04 AI Experiments: https://wordpress.org/plugins/ai/
-32. Build your first AI-Powered WordPress plugin
+33. Build your first AI-Powered WordPress plugin
     - https://developer.wordpress.org/news/2026/07/build-your-first-ai-powered-wordpress-plugin/
     - A detailed tutorial of how to implement all 4 building blocks in an afternoon
-33. Want more?
+34. Want more?
     - wp-bench: benchmark models for WordPress development (https://github.com/WordPress/wp-bench)
     - agent-skills: expert WordPress knowledge for AI coding assistants (https://github.com/WordPress/agent-skills)
     - (image: slide-21-want-more.jpg)
-34. A recent wp-bench run
+35. A recent wp-bench run
     - Latest three models from OpenAI, Anthropic and Google · 350 tests each
     - 1 Claude Opus 5.5 (Anthropic) 90.6%
     - 2 Gemini 4 Argon (Google) 90.0%
@@ -155,13 +159,13 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - 8 Claude Haiku 5.5 (Anthropic) 82.3%
     - 9 GPT-6 Luna (OpenAI) 77.7%
     - https://wp-ai-benchmarks.space.fast/
-35. agent-skills
+36. agent-skills
     - Expert-level WordPress knowledge for AI coding assistants
     - `npx skills add WordPress/agent-skills --list`
     - `npx skills add WordPress/agent-skills --skill wp-abilities-api`
     - Skills: wp-abilities-api, wp-block-development, wp-block-themes, wp-plugin-development, wp-rest-api, wp-interactivity-api, wp-performance, wp-phpstan, wp-playground, wp-wpcli-and-ops, + more
     - https://github.com/WordPress/agent-skills
-36. Any questions?
-37. Thank you.
+37. Any questions?
+38. Thank you.
     - jonathanbossenger@gmail.com
     - https://jonathanbossenger.com/

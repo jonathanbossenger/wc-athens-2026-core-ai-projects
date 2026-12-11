@@ -401,19 +401,6 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
     </div>
   </section>
 
-  <!-- Abilities next -->
-  <section class="slide">
-    <div class="top"><span class="eyebrow">Abilities API</span><span class="meta">WordCamp Athens 2026</span></div>
-    <div class="body">
-      <h2>Next: <em>native</em> Abilities</h2>
-      <p class="lede" style="margin-bottom:40px">A baseline set of Abilities for <strong>common site management workflows</strong>.</p>
-      <ul class="sq" style="max-width:1300px">
-        <li>A few foundational Abilities may land in <strong>WordPress 7.2</strong>.</li>
-        <li>A useful native set is targeted for <strong>WordPress 7.3</strong>.</li>
-      </ul>
-    </div>
-  </section>
-
   <!-- Abilities diagram -->
   <section class="slide">
     <div class="top"><span class="eyebrow">Abilities API</span><span class="meta">WordCamp Athens 2026</span></div>
@@ -422,6 +409,55 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
       <figure class="slot contain" data-label="Abilities API diagram&#10;images/slide-08-abilities-api-diagram.png">
         <img src="images/slide-08-abilities-api-diagram.png" alt="Diagram of the Abilities API as a central registry of WordPress capabilities, consumed by plugins and themes, automation systems and AI agents" onerror="this.remove()">
       </figure>
+    </div>
+  </section>
+
+  <!-- Abilities code example -->
+  <section class="slide">
+    <div class="top"><span class="eyebrow">Abilities API</span><span class="meta">WordCamp Athens 2026</span></div>
+    <div class="body">
+      <h2 class="compact">Registering an <em>Ability</em></h2>
+      <pre class="terminal" style="margin:8px 0 0; font-size:15px; line-height:1.35; padding:18px 28px; white-space:pre; overflow:hidden; font-variant-ligatures:none">function my_plugin_register_abilities(): void {
+    wp_register_ability(
+        'my-plugin/analyze-text',
+        array(
+            'label'                 =&gt; __( 'Analyze Text', 'my-plugin' ),
+            'description'           =&gt; __( 'Performs sentiment analysis on the provided text.', 'my-plugin' ),
+            'category'              =&gt; 'text-processing',
+            'input_schema'          =&gt; array(
+                'type'      =&gt; 'string',
+                'minLength' =&gt; 10,
+            ),
+            'output_schema'         =&gt; array(
+                'type' =&gt; 'string',
+                'enum' =&gt; array( 'positive', 'negative', 'neutral' ),
+            ),
+            'execute_callback'      =&gt; 'my_plugin_analyze_text',
+            'required_capabilities' =&gt; array( 'edit_posts' ),
+            'permission_callback'   =&gt; 'my_plugin_can_analyze_text',
+            'meta'                  =&gt; array(
+                'annotations' =&gt; array( 'readonly' =&gt; true ),
+                'public'      =&gt; true,
+            ),
+        )
+    );
+}
+add_action( 'wp_abilities_api_init', 'my_plugin_register_abilities' );</pre>
+      <p style="margin-top:12px; font-size:20px"><a class="link" href="https://developer.wordpress.org/reference/functions/wp_register_ability/" target="_blank" rel="noopener noreferrer">developer.wordpress.org/reference/functions/wp_register_ability</a></p>
+    </div>
+  </section>
+
+  <!-- Abilities next -->
+  <section class="slide">
+    <div class="top"><span class="eyebrow">Abilities API</span><span class="meta">WordCamp Athens 2026</span></div>
+    <div class="body">
+      <h2>Current and future <em>Abilities</em></h2>
+      <p class="lede" style="margin-bottom:36px">A baseline set of Abilities for <strong>common site management workflows</strong>.</p>
+      <ul class="sq" style="max-width:1500px">
+        <li><strong>WordPress 6.9:</strong> <code style="white-space:nowrap; font-size:0.85em">core/get-site-info</code>, <code style="white-space:nowrap; font-size:0.85em">core/get-user-info</code>, <code style="white-space:nowrap; font-size:0.85em">core/get-environment-info</code></li>
+        <li><strong>New in WordPress 7.2:</strong> <code style="white-space:nowrap; font-size:0.85em">core/content-query</code>, <code style="white-space:nowrap; font-size:0.85em">core/settings-get</code>, <code style="white-space:nowrap; font-size:0.85em">core/users-query</code></li>
+        <li>More to come in <strong>7.3</strong></li>
+      </ul>
     </div>
   </section>
 
@@ -477,6 +513,17 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
     </div>
   </section>
 
+  <!-- MCP diagram -->
+  <section class="slide">
+    <div class="top"><span class="eyebrow">MCP Adapter</span><span class="meta">WordCamp Athens 2026</span></div>
+    <div class="body shot" style="--ratio:2048/1022">
+      <h2>One adapter, <em>any agent</em></h2>
+      <figure class="slot contain" data-label="MCP Adapter diagram&#10;images/slide-12-mcp-adapter-diagram.png">
+        <img src="images/slide-12-mcp-adapter-diagram.png" alt="Diagram of the MCP Adapter exposing WordPress Abilities as tools and resources to Claude, Cursor, Copilot and ChatGPT" onerror="this.remove()">
+      </figure>
+    </div>
+  </section>
+
   <!-- MCP roadmap -->
   <section class="slide">
     <div class="top"><span class="eyebrow">MCP Adapter</span><span class="meta">WordCamp Athens 2026</span></div>
@@ -486,17 +533,6 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
         <li><strong>7.2:</strong> rapid iteration on reliability, security and usability.</li>
         <li><strong>7.3:</strong> a proposal to bring MCP into Core.<span class="sub">Either a direct merge, or bundled so it can evolve independently.</span></li>
       </ul>
-    </div>
-  </section>
-
-  <!-- MCP diagram -->
-  <section class="slide">
-    <div class="top"><span class="eyebrow">MCP Adapter</span><span class="meta">WordCamp Athens 2026</span></div>
-    <div class="body shot" style="--ratio:2048/1022">
-      <h2>One adapter, <em>any agent</em></h2>
-      <figure class="slot contain" data-label="MCP Adapter diagram&#10;images/slide-12-mcp-adapter-diagram.png">
-        <img src="images/slide-12-mcp-adapter-diagram.png" alt="Diagram of the MCP Adapter exposing WordPress Abilities as tools and resources to Claude, Cursor, Copilot and ChatGPT" onerror="this.remove()">
-      </figure>
     </div>
   </section>
 
