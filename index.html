@@ -214,6 +214,10 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
 .thanks h1 { font-size: 180px; margin-bottom: 40px; }
 .thanks .lede { font-family: var(--font-mono); font-size: 30px; line-height: 1.7; }
 
+/* ---------- QR code ---------- */
+.qr { position: absolute; right: var(--slide-pad-x); bottom: calc(var(--slide-footer) + 32px); width: 160px; height: 160px; padding: 10px; background: #fff; border: 1px solid var(--rule, #DDE3EC); z-index: 2; }
+.slide[data-foot="false"] .qr { bottom: 64px; }
+
 /* ---------- Winner + podium ---------- */
 .winner { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--gap-split); align-items: center; }
 .winner .kicker { font-family: var(--font-mono); font-size: 22px; letter-spacing: .1em; color: var(--ink-muted); margin-bottom: 12px; }
@@ -286,6 +290,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
       <h1><span class="pre">WordPress 🤝 AI</span>A tour of the <em>Core AI</em> projects</h1>
       <p class="by"><strong>Jonathan Bossenger</strong> · Developer Advocate, Automattic</p>
     </div>
+    <img class="qr" src="images/WordCamp_Athens_2026-1024.jpeg" alt="QR code: WordCamp Athens 2026">
   </section>
 
   <!-- Intro -->
@@ -307,6 +312,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
         </figure>
       </div>
     </div>
+    <img class="qr" src="images/WordCamp_Athens_2026-1024.jpeg" alt="QR code: WordCamp Athens 2026">
   </section>
 
   <!-- Core AI team -->
@@ -317,7 +323,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
       <ul class="sq" style="max-width:1250px">
         <li>Formed in <strong>May 2025</strong>.</li>
         <li>Accelerates and coordinates AI projects across the WordPress ecosystem.</li>
-        <li>Core team reps from across the WordPress ecosystem.</li>
+        <li>Founded by team reps from across the WordPress Core ecosystem.</li>
       </ul>
       <p style="margin-top:40px"><a class="link" href="https://make.wordpress.org/ai/" target="_blank" rel="noopener noreferrer">make.wordpress.org/ai</a></p>
     </div>
@@ -800,14 +806,6 @@ add_action( 'wp_abilities_api_init', 'my_plugin_register_abilities' );</pre>
     </div>
   </section>
 
-  <!-- Questions -->
-  <section class="slide statement" data-theme="bright">
-    <div class="top"><span class="eyebrow">Questions welcome</span><span class="meta">WordCamp Athens 2026</span></div>
-    <div class="body">
-      <h2>Any <em>questions?</em></h2>
-    </div>
-  </section>
-
   <!-- Thank you -->
   <section class="slide thanks" data-theme="bright">
     <div class="top"><span class="eyebrow">Questions welcome</span><span class="meta">WordCamp Athens 2026</span></div>
@@ -815,6 +813,7 @@ add_action( 'wp_abilities_api_init', 'my_plugin_register_abilities' );</pre>
       <h1>Thank <em>you.</em></h1>
       <p class="lede">jonathanbossenger@gmail.com<br><a href="https://jonathanbossenger.com/" target="_blank" rel="noopener noreferrer">jonathanbossenger.com</a></p>
     </div>
+    <img class="qr" src="images/WordCamp_Athens_2026-1024.jpeg" alt="QR code: WordCamp Athens 2026">
   </section>
 
 </main>

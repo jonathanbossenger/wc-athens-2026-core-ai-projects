@@ -11,16 +11,18 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
 1. Title
    - WordPress 🤝 AI: A tour of the Core AI projects
    - Jonathan Bossenger · Developer Advocate, Automattic
+   - (image: WordCamp_Athens_2026-1024.jpeg, QR code, bottom right)
 2. Intro: Hi, I'm Jonathan
    - Developer Advocate at Automattic
    - Based in Cape Town, South Africa
    - AI experimenter
    - https://jonathanbossenger.com/
    - (image: slide-02-intro.jpg)
+   - (image: WordCamp_Athens_2026-1024.jpeg, QR code, bottom right)
 3. The WordPress Core AI team
    - Formed in May 2025
    - Accelerates and coordinates AI projects across the WordPress ecosystem
-   - Core team reps from across the WordPress ecosystem
+   - Founded by team reps from across the WordPress Core ecosystem
    - https://make.wordpress.org/ai/
 4. Open building blocks
    - Make WordPress AI-ready without forcing a single vendor or model into Core
@@ -167,7 +169,7 @@ A tour of the WordPress Core AI team's building blocks: the Abilities API, the M
     - `npx skills add WordPress/agent-skills --skill wp-abilities-api`
     - Skills: wp-abilities-api, wp-block-development, wp-block-themes, wp-plugin-development, wp-rest-api, wp-interactivity-api, wp-performance, wp-phpstan, wp-playground, wp-wpcli-and-ops, + more
     - https://github.com/WordPress/agent-skills
-37. Any questions?
-38. Thank you.
+37. Thank you.
     - jonathanbossenger@gmail.com
     - https://jonathanbossenger.com/
+    - (image: WordCamp_Athens_2026-1024.jpeg, QR code, bottom right)
