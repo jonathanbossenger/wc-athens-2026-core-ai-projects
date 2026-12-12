@@ -218,6 +218,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
 .qr { position: absolute; right: var(--slide-pad-x); bottom: calc(var(--slide-footer) + 32px); width: 160px; height: 160px; padding: 10px; background: #fff; border: 1px solid var(--rule, #DDE3EC); z-index: 2; }
 .slide[data-foot="false"] .qr { bottom: 64px; }
 .slide.title .qr { width: 320px; height: 320px; padding: 20px; }
+.slide.intro .qr { width: 320px; height: 320px; padding: 20px; }
 
 /* ---------- Winner + podium ---------- */
 .winner { display: grid; grid-template-columns: 1.3fr 1fr; gap: var(--gap-split); align-items: center; }
@@ -295,7 +296,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
   </section>
 
   <!-- Intro -->
-  <section class="slide">
+  <section class="slide intro">
     <div class="top"><span class="eyebrow">Intro</span><span class="meta">WordCamp Athens 2026</span></div>
     <div class="body">
       <div class="split wide-left">
@@ -308,7 +309,7 @@ ul.sq li .sub { display: block; color: var(--ink-muted); font-size: 28px; }
           </ul>
           <p style="margin-top:36px"><a class="link" href="https://jonathanbossenger.com/" target="_blank" rel="noopener noreferrer">jonathanbossenger.com</a></p>
         </div>
-        <figure class="slot" style="width:480px; height:480px; justify-self:center; margin-bottom:150px" data-label="Headshot&#10;images/slide-02-intro.jpg">
+        <figure class="slot" style="width:360px; height:360px; justify-self:start; align-self:start; margin-top:-130px" data-label="Headshot&#10;images/slide-02-intro.jpg">
           <img src="images/slide-02-intro.jpg" alt="Jonathan Bossenger speaking on stage with a microphone" onerror="this.remove()">
         </figure>
       </div>
